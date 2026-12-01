@@ -26,3 +26,8 @@ redirect_urls = [
 
 [build]
 automatically_update_urls_on_dev = true
+
+[network_access]
+allowed_sources = [
+  "https://aerotex-widgets.vercel.app"
+]
